@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run Memory8 Simulation",
+      "type": "cppvsdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/memory_8cell/memory_8cell.vvp",
+      "args": [],
+      "cwd": "${workspaceFolder}/memory_8cell",
+      "preLaunchTask": "Build Memory8",
+      "console": "integratedTerminal"
+    }
+  ]
+}

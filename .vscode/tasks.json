@@ -1,0 +1,44 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build Memory8",
+      "type": "process",
+      "command": "C:\\Users\\HP\\Documents\\downloads\\oss-cad-suite\\bin\\iverilog.exe",
+      "args": [
+        "-o",
+        "memory_8cell.vvp",
+        "tb/tb_Memory8.v",
+        "src/Memory8.v",
+        "src/MemoryCell.v"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}/memory_8cell",
+        "env": {
+          "PATH": "C:\\Users\\HP\\Documents\\downloads\\oss-cad-suite\\lib;${env:PATH}"
+        }
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Run Memory8 Simulation",
+      "type": "process",
+      "command": "C:\\Users\\HP\\Documents\\downloads\\oss-cad-suite\\bin\\vvp.exe",
+      "args": [
+        "memory_8cell.vvp"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}/memory_8cell",
+        "env": {
+          "PATH": "C:\\Users\\HP\\Documents\\downloads\\oss-cad-suite\\lib;${env:PATH}"
+        }
+      },
+      "group": "test",
+      "problemMatcher": []
+    }
+  ]
+}
